@@ -13,8 +13,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "composeKit",
-            url: "https://github.com/conekta/conekta-components-ios/releases/download/1.3.0/composeKit.xcframework.zip",
-            checksum: "3814e3f6465725064095c409fbdc9b2425533c1ebf363c2a6d0eecb4000f3748"
+            url: "https://github.com/conekta/conekta-components-ios/releases/download/1.4.0-beta.3/composeKit.xcframework.zip",
+            checksum: "529a5661f66de57481aba134ed711a17749cd671329e5106f1fdf37a00cc137c"
         ),
     ]
 )
