@@ -13,7 +13,7 @@ out). Or in your `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/conekta/conekta-components-ios", from: "1.4.3"),
+    .package(url: "https://github.com/conekta/conekta-components-ios", from: "1.4.4"),
 ],
 targets: [
     .target(name: "YourApp", dependencies: [.product(name: "composeKit", package: "conekta-components-ios")]),
